@@ -1,3 +1,1 @@
-.DS_Store
-node_modules/
-.venv/
+Nothing needs to be added to .gitignore since only a markdown file (SKILL.md) was added, which is a source/config file and should not be ignored.
